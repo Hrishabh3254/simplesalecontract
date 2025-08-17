@@ -1,0 +1,18 @@
+---
+id: 0
+name: Testnet deployment
+network: testnet
+stacks-node: "https://api.testnet.hiro.so"
+bitcoin-node: "http://blockstack:blockstacksystem@bitcoind.testnet.stacks.co:18332"
+plan:
+  batches:
+    - id: 0
+      transactions:
+        - contract-publish:
+            contract-name: simple-nft-sale
+            expected-sender: STJ4WKY8XCD0J76RH1JR14ERV5ZS9T3MGV63SZ1R
+            cost: 20800
+            path: "contracts\\simple-nft-sale.clar"
+            anchor-block-only: true
+            clarity-version: 1
+      epoch: "2.05"
